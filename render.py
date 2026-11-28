@@ -201,10 +201,10 @@ def main():
     uy = 548
     d.text((10, uy), "THE DAY IN UTC", font=F(12, True), fill=RED)
     tx = 150
-    for t, ev in DATA["utc_timeline"][:5]:
+    for t, ev in DATA["utc_timeline"]:
         s = "%s  %s" % (t, ev)
         d.text((tx, uy), s, font=F(10, True), fill=NAVY)
-        tx += d.textlength(s, font=F(10, True)) + 22
+        tx += d.textlength(s, font=F(10, True)) + 8
 
     # ---------- medium grid ----------
     my = 566
@@ -234,7 +234,7 @@ def main():
     for i, (n, head, src) in enumerate(also):
         col, row = i % 2, i // 2
         x = 10 + col * 502
-        y = ay + 18 + row * 11
+        y = ay + 16 + row * 10
         d.text((x, y), "%d." % n, font=F(10, True), fill=RED)
         d.text((x + 22, y), trunc(d, head, F(10), 502 - 22 - d.textlength(" — " + src, font=F(10)) - 4) + " — " + src,
                font=F(10), fill=INK)
