@@ -1,0 +1,371 @@
+{
+ "also": [
+  [
+   14,
+   "Netanyahu offers rotating premiership to Eisenkot",
+   "France 24"
+  ],
+  [
+   15,
+   "Zelensky calls Trump–Putin friendship “strange”",
+   "BBC"
+  ],
+  [
+   16,
+   "EU leaders fail to agree 2028–2034 budget",
+   "CNBC"
+  ],
+  [
+   17,
+   "UK energy bills to rise 26% in January",
+   "BBC"
+  ],
+  [
+   18,
+   "Norse Atlantic files for bankruptcy",
+   "CNBC"
+  ],
+  [
+   19,
+   "Oil near $91 as Houthi attacks tighten supply",
+   "OilPrice"
+  ],
+  [
+   20,
+   "Baghdad moves to control Kurdish oil, borders",
+   "OilPrice"
+  ],
+  [
+   21,
+   "Uganda starts Africa's first mRNA Ebola vaccine trial",
+   "Africanews"
+  ],
+  [
+   22,
+   "WHO: measles progress has stalled",
+   "France 24"
+  ],
+  [
+   23,
+   "UN warns hunger will deepen in 16 countries",
+   "CBC"
+  ],
+  [
+   24,
+   "Student protests turn violent in Tirana",
+   "CBC"
+  ],
+  [
+   25,
+   "Canada's top court upholds Quebec symbols ban",
+   "BBC"
+  ],
+  [
+   26,
+   "Denisovan remains found in southern China",
+   "Phys.org"
+  ],
+  [
+   27,
+   "Macy's parade held Saturday after storm delay",
+   "BBC"
+  ],
+  [
+   28,
+   "UK pensions department confirms cyber-attack",
+   "Guardian"
+  ],
+  [
+   29,
+   "N. Korean hackers launder $6.3bn crypto haul",
+   "Japan Times"
+  ],
+  [
+   30,
+   "Lula picks banker Trabuco as finance minister",
+   "La Nación"
+  ],
+  [
+   31,
+   "El Niño floods hit Peru and Ecuador; 34 dead",
+   "Al Jazeera"
+  ],
+  [
+   32,
+   "Hamas says chief's son survived Israeli strike",
+   "Al Jazeera"
+  ],
+  [
+   33,
+   "US Air Force cloud platform reportedly hacked",
+   "SCMP"
+  ],
+  [
+   34,
+   "Canada seeks 25 years for poison seller",
+   "BBC"
+  ],
+  [
+   35,
+   "Uganda to pull troops from Lubero, DR Congo",
+   "France 24"
+  ],
+  [
+   36,
+   "Estonia to close Russia border on 1 Dec",
+   "Euronews"
+  ],
+  [
+   37,
+   "Turkey detains journalists in Halk TV probe",
+   "BBC"
+  ]
+ ],
+ "date": "Saturday 28 November 2026",
+ "day_of_year": 332,
+ "leads": [
+  {
+   "body": "An explosives depot blew up beside a middle school in Asadabad, Kunar. Most of the 10 dead were students; about 110 were wounded. Officials blame carelessness at the depot.",
+   "headline": "Blast beside Afghan school kills 10 children",
+   "icon": "blast",
+   "lat": 34.5,
+   "lon": 71.0,
+   "n": 1,
+   "place": "Kunar, Afghanistan",
+   "region": "ASIA",
+   "source": "BBC · NPR · CBC",
+   "status": "CONFIRMED"
+  },
+  {
+   "body": "Moscow says its defences shot down 1,246 Ukrainian drones overnight, 400+ bound for Moscow — a claim not independently verified. Kyiv proposes a Black Sea ceasefire for grain exports.",
+   "headline": "Russia claims 1,246 drones downed in record night",
+   "icon": "drone",
+   "lat": 49.0,
+   "lon": 32.0,
+   "n": 2,
+   "place": "Kyiv, Ukraine",
+   "region": "EUROPE",
+   "source": "Reuters · RFE/RL",
+   "status": "REPORTED"
+  },
+  {
+   "body": "The opposition KMT held Taipei and New Taipei in local elections; the ruling DPP gained seats, its best in a decade. China sent 33 warplanes and 8 warships around Taiwan.",
+   "headline": "Taiwan votes as China circles the island",
+   "icon": "ballot",
+   "lat": 25.0,
+   "lon": 121.0,
+   "n": 3,
+   "place": "Taipei, Taiwan",
+   "region": "ASIA",
+   "source": "Guardian · France 24",
+   "status": "CONFIRMED"
+  }
+ ],
+ "left_out": "Argentina's central-bank printing ban (voted Thu 26 Nov) · US Thanksgiving travel storms (Fri 27 Nov)",
+ "medium": [
+  {
+   "body": "Polls put the conservative PP ahead; PP + far-right Vox could win a majority.",
+   "headline": "Spain votes Sunday in snap election",
+   "icon": "ballot",
+   "lat": 40.4,
+   "lon": -3.7,
+   "n": 4,
+   "place": "Madrid, Spain",
+   "region": "EUROPE",
+   "source": "Guardian · BBC",
+   "status": "REPORTED"
+  },
+  {
+   "body": "US aircraft hit the Palau-flagged Pacific Archer; second such action.",
+   "headline": "US disables ship 'breaching Iran blockade'",
+   "icon": "ship",
+   "lat": 24.0,
+   "lon": 59.0,
+   "n": 5,
+   "place": "Gulf of Oman",
+   "region": "MIDDLE EAST",
+   "source": "CBS · PBS",
+   "status": "CONFIRMED"
+  },
+  {
+   "body": "Witnesses say children were among the dead in a strike on a wedding.",
+   "headline": "Airstrike on wedding venue kills about 20",
+   "icon": "blast",
+   "lat": 20.0,
+   "lon": 96.0,
+   "n": 6,
+   "place": "Myanmar",
+   "region": "ASIA",
+   "source": "Al Jazeera · SCMP",
+   "status": "REPORTED"
+  },
+  {
+   "body": "Jess Wilson to become the state's first woman to win the premiership at an election.",
+   "headline": "Labor loses Victoria after 12 years",
+   "icon": "ballot",
+   "lat": -37.8,
+   "lon": 145.0,
+   "n": 7,
+   "place": "Melbourne, Australia",
+   "region": "OCEANIA",
+   "source": "Guardian",
+   "status": "CONFIRMED"
+  },
+  {
+   "body": "The army confirmed the strike and called the men Hamas members; MSF rejects it.",
+   "headline": "Israeli strike kills two MSF guards",
+   "icon": "medical",
+   "lat": 31.5,
+   "lon": 34.5,
+   "n": 8,
+   "place": "Gaza City",
+   "region": "MIDDLE EAST",
+   "source": "BBC · France 24",
+   "status": "CONFIRMED"
+  },
+  {
+   "body": "Saudi defences downed a missile aimed at the capital; strikes on Sanaa wounded 15.",
+   "headline": "Houthi missile at Riyadh intercepted",
+   "icon": "missile",
+   "lat": 24.6,
+   "lon": 46.7,
+   "n": 9,
+   "place": "Riyadh, Saudi Arabia",
+   "region": "MIDDLE EAST",
+   "source": "Africanews · MEE",
+   "status": "CONFIRMED"
+  },
+  {
+   "body": "The 2027 budget passes 317–260, with €210.4bn in new borrowing.",
+   "headline": "Bundestag passes record €556bn budget",
+   "icon": "chart",
+   "lat": 52.5,
+   "lon": 13.4,
+   "n": 10,
+   "place": "Berlin, Germany",
+   "region": "EUROPE",
+   "source": "Reuters",
+   "status": "CONFIRMED"
+  },
+  {
+   "body": "Paul Mackenzie convicted of manslaughter for followers told to fast to death.",
+   "headline": "Cult leader guilty of 123 more deaths",
+   "icon": "gavel",
+   "lat": -3.2,
+   "lon": 40.0,
+   "n": 11,
+   "place": "Malindi, Kenya",
+   "region": "AFRICA",
+   "source": "Al Jazeera · BBC",
+   "status": "CONFIRMED"
+  },
+  {
+   "body": "S&P 500 +1.6%, Nasdaq +2.3%; US online Black Friday sales hit $13.1bn, up 11%.",
+   "headline": "Wall Street rebounds as AI fears ease",
+   "icon": "market",
+   "lat": 40.7,
+   "lon": -74.0,
+   "n": 12,
+   "place": "New York, USA",
+   "region": "AMERICAS",
+   "source": "CNBC · UPI",
+   "status": "CONFIRMED"
+  },
+  {
+   "body": "ITLOS votes 18–3 it lacks jurisdiction; the Sea Lion oil project can proceed.",
+   "headline": "Tribunal rejects Argentina's Falklands bid",
+   "icon": "oil",
+   "lat": -51.7,
+   "lon": -59.0,
+   "n": 13,
+   "place": "Falkland Islands",
+   "region": "AMERICAS",
+   "source": "BBC · CBS",
+   "status": "CONFIRMED"
+  }
+ ],
+ "numbers": [
+  [
+   "1,246",
+   "drones claimed downed"
+  ],
+  [
+   "10",
+   "killed at Afghan school"
+  ],
+  [
+   "€556bn",
+   "German budget 2027"
+  ],
+  [
+   "$91",
+   "Brent crude"
+  ],
+  [
+   "+1.6%",
+   "S&P 500"
+  ],
+  [
+   "123",
+   "cult deaths: guilty"
+  ]
+ ],
+ "regions": [
+  [
+   "Asia",
+   5
+  ],
+  [
+   "Europe",
+   11
+  ],
+  [
+   "Middle East",
+   7
+  ],
+  [
+   "Africa",
+   3
+  ],
+  [
+   "Americas",
+   8
+  ],
+  [
+   "Oceania",
+   1
+  ],
+  [
+   "Global",
+   2
+  ]
+ ],
+ "sources_line": "Sources: BBC, Reuters, AP, AFP, Guardian, Al Jazeera, France 24, CNBC, NPR, CBC, SCMP, OilPrice",
+ "title": "Saturday 28 November: 37 date-checked stories, 7 regions, 13 drawn",
+ "utc_timeline": [
+  [
+   "~03:30",
+   "Kunar blast"
+  ],
+  [
+   "08:00",
+   "Taiwan polls close"
+  ],
+  [
+   "~09:00",
+   "Victoria called"
+  ],
+  [
+   "~13:00",
+   "US disables ship"
+  ],
+  [
+   "~18:00",
+   "Germany budget"
+  ],
+  [
+   "21:00",
+   "Wall St closes +1.6%"
+  ]
+ ]
+}
